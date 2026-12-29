@@ -1,3 +1,3 @@
-import { project } from './projectSchema';
+import { project } from './projectSchema'
 
-export const schemaTypes = [project()];
+export const schemaTypes = [project()]

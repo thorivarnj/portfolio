@@ -1,7 +1,7 @@
 <script>
-	import { i18n } from '$lib/i18n'
+	import { i18n } from '#lib/i18n.js'
 	import clsx from 'clsx'
-	import SocialMedia from '$lib/components/SocialMedia.svelte'
+	import SocialMedia from '#lib/components/SocialMedia.svelte'
 </script>
 
 <div

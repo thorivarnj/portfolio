@@ -1,14 +1,18 @@
-import type { ProjectType } from "$lib/sanity/schemas/projectSchema"
-import { client } from "$lib/utils/sanity"
+import type { ProjectType } from '#lib/sanity/schemas/projectSchema.js'
+import { client } from '#lib/utils/sanity.js'
 
 export const load = async () => {
-    const projects: Promise<Array<ProjectType>> = await client.fetch(/* groq */ `*[
+	const projects: ProjectType[] = await client
+		.fetch(
+			/* groq */ `*[
         _type == "project"
     ]{
         ...
-    }`).catch((error) => {
-        throw new Error(error)
-    })
+    }`
+		)
+		.catch((error: unknown) => {
+			throw new Error(String(error))
+		})
 
-    return { projects }
+	return { projects }
 }

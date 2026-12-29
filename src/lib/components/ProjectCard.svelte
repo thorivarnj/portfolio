@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { i18n } from '$lib/i18n'
-	import type { ProjectType } from '$lib/sanity/schemas/projectSchema'
-	import { sanityImageLink } from '$lib/utils/SanityImage'
+	import { i18n } from '#lib/i18n.js'
+	import type { ProjectType } from '#lib/sanity/schemas/projectSchema.js'
+	import { sanityImageLink } from '#lib/utils/SanityImage.js'
 
 	export let project: ProjectType
 </script>
 
 <article
-	class="md:max-w-80 aspect-w-100 mx-8 my-8 flex min-w-[270px] max-w-[400px] flex-1 flex-col border-4 border-black bg-xanthous shadow-black drop-shadow-block"
+	class="aspect-w-100 mx-8 my-8 flex max-w-[400px] min-w-[270px] flex-1 flex-col border-4 border-black bg-xanthous shadow-black drop-shadow-block md:max-w-80"
 >
 	<header class="mx-4 flex items-center justify-between space-x-8">
 		<h2 class="balance my-4 font-righteous text-3xl">{project.title}</h2>
@@ -23,8 +23,9 @@
 		<a
 			href={'projects/' + project.slug.current}
 			class="border-2px border-4 border-black bg-emerald px-4 py-2 font-righteous text-lg drop-shadow-block_sm hover:bg-bright_pink"
-			>{i18n.projectcard.cta}</a
 		>
+			{i18n.projectcard.cta}
+		</a>
 
 		{#if project.githubLink}
 			<a class="brightness-0 saturate-100 filter" target="_blank" href={project.githubLink}>

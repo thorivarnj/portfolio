@@ -1,13 +1,13 @@
 <script lang="ts">
-	import HomepageCard from '$lib/components/homepage-card.svelte'
-	import { i18n } from '$lib/i18n'
+	import HomepageCard from '#lib/components/homepage-card.svelte'
+	import { i18n } from '#lib/i18n.js'
 	import clsx from 'clsx'
 
 	let cards = i18n.index.cards
 </script>
 
 <svelte:head>
-	<title>tinj.io | homepage</title>
+	<title>nirisen.no | homepage</title>
 </svelte:head>
 
 <div
@@ -44,8 +44,10 @@
 						'drop-shadow-block_sm',
 						'hover:bg-bright_pink',
 						'my-6'
-					)}>{i18n.index.button}</a
+					)}
 				>
+					{i18n.index.button}
+				</a>
 			</section>
 
 			<img src="/portrett-portfolio.png" alt="" class="my-10 bg-custom_radial" />

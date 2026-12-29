@@ -1,9 +1,9 @@
-import { client } from '$lib/utils/sanity'
-import imageUrlBuilder from '@sanity/image-url'
-import type { Image, ImageSchemaType } from 'sanity'
+import { client } from '#lib/utils/sanity.js'
+import { createImageUrlBuilder } from '@sanity/image-url'
+import type { ImageSchemaType } from 'sanity'
 
 // Get a pre-configured url-builder from your sanity client
-const builder = imageUrlBuilder(client)
+const builder = createImageUrlBuilder(client)
 
 // Then we like to make a simple function like this that gives the
 // builder an image and returns the builder for you to specify additional

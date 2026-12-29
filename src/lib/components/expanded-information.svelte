@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { ProjectType } from '$lib/sanity/schemas/projectSchema'
-	import { sanityImageLink } from '$lib/utils/SanityImage'
+	import type { ProjectType } from '#lib/sanity/schemas/projectSchema.js'
+	import { sanityImageLink } from '#lib/utils/SanityImage.js'
 	import { toPlainText } from '@portabletext/svelte'
 	import clsx from 'clsx'
 	export let data: ProjectType['expandedInfo']

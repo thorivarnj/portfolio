@@ -1,13 +1,12 @@
 <script>
-	import ProjectCard from '$lib/components/ProjectCard.svelte'
-	// @ts-ignore
-	import { i18n } from '$lib/i18n.ts'
+	import ProjectCard from '#lib/components/ProjectCard.svelte'
+	import { i18n } from '#lib/i18n.js'
 
 	export let data
 </script>
 
 <svelte:head>
-	<title>tinj.io | projects</title>
+	<title>nirisen.no | projects</title>
 </svelte:head>
 
 <section class="mx-auto max-w-7xl px-2 py-16 sm:px-6 lg:px-8">

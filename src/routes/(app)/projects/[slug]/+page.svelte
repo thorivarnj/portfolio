@@ -1,7 +1,7 @@
 <script lang="ts">
-	import ExpandedInformation from '$lib/components/expanded-information.svelte'
-	import type { ProjectType } from '$lib/sanity/schemas/projectSchema.js'
-	import { sanityImageLink } from '$lib/utils/SanityImage'
+	import ExpandedInformation from '#lib/components/expanded-information.svelte'
+	import type { ProjectType } from '#lib/sanity/schemas/projectSchema.js'
+	import { sanityImageLink } from '#lib/utils/SanityImage.js'
 	import clsx from 'clsx'
 
 	export let data: { project: ProjectType[] }
@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>tinj.io | {project.slug.current}</title>
+	<title>nirisen.no | {project.slug.current}</title>
 </svelte:head>
 
 <div class="relative">
@@ -18,7 +18,7 @@
 		src={sanityImageLink(project.image)}
 		alt=""
 	/>
-	<div class="absolute inset-0 bg-gradient-to-t from-af_white to-100%" />
+	<div class="absolute inset-0 bg-gradient-to-t from-af_white to-100%"></div>
 </div>
 
 <div class={clsx('flex', 'justify-center', 'mx-6')}>

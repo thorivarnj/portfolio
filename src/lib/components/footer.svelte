@@ -11,13 +11,17 @@
 					<a
 						href="https://www.linkedin.com/in/thor-ivar-nirisen-johansen-383934138/?originalSubdomain=no"
 						target="_blank"
-						class="hover:text-bright_pink hover:underline hover:transition">LinkedIn</a
+						class="hover:text-bright_pink hover:underline hover:transition"
 					>
+						LinkedIn
+					</a>
 					<a
 						href="https://github.com/tijohans"
 						target="_blank"
-						class="hover:text-bright_pink hover:underline hover:transition">Github</a
+						class="hover:text-bright_pink hover:underline hover:transition"
 					>
+						Github
+					</a>
 				</div>
 			</section>
 			<section>Website designed and developed by me</section>

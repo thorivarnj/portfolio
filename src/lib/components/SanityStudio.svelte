@@ -1,18 +1,18 @@
 <script lang="ts">
-	import { renderStudio, defineConfig, type StudioProps } from 'sanity';
-	import { onMount } from 'svelte';
+	import { renderStudio, defineConfig, type StudioProps } from 'sanity'
+	import { onMount } from 'svelte'
 
-	export let config: StudioProps['config'];
+	export let config: StudioProps['config']
 
-	let studioEl: HTMLDivElement;
+	let studioEl: HTMLDivElement
 
 	onMount(() => {
 		if (studioEl) {
-			const sanityConfig = defineConfig(config);
+			const sanityConfig = defineConfig(config)
 
-			renderStudio(studioEl, sanityConfig);
+			renderStudio(studioEl, sanityConfig)
 		}
-	});
+	})
 </script>
 
 <svelte:head>
@@ -22,7 +22,7 @@
 </svelte:head>
 
 <div id="svelte-studio">
-	<div bind:this={studioEl} />
+	<div bind:this={studioEl}></div>
 </div>
 
 <style>
